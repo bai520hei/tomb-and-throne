@@ -44,3 +44,5 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 Controls: WASD walk, Shift run, E build/interact/start boss, **Q day/night switch**, 1/2/3 convert burial goods at nightfall, **J/F or click = Sun Spear**, **Space = dodge-roll**, M map, click sets golden route. Difficulty: Normal / Hard (default) / Pharaoh. HUD tracks your pharaoh identity and skill, cycle, day/night, hearts, shield, people, gold, burial goods and spear damage.
+
+[![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000) [![rank](https://make.fun/badge/best-open-world-game-20261224-0000/bai520hei/tomb-and-throne/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000) [![reward](https://make.fun/badge/best-open-world-game-20261224-0000/bai520hei/tomb-and-throne/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
