@@ -35,6 +35,12 @@ Defeating Ra does not end the game: you lead the pharaohs into dawn and return i
 After Akhenaten the wheel turns back to Ramesses II — same throne, stronger gods.
 
 ## Play
-Open `game/index.html` offline in a desktop browser. WASD walk, Shift run, E build/interact/start boss, **Q day/night switch**, 1/2/3 convert burial goods at nightfall, **J/F or click = Sun Spear**, **Space = dodge-roll**, M map, click sets golden route. Difficulty: Normal / Hard (default) / Pharaoh. HUD tracks your pharaoh identity and skill, cycle, day/night, hearts, shield, people, gold, burial goods and spear damage.
+Just open `game/index.html` directly in a desktop browser — it plays fully offline, no build step or network needed. Click **Begin Reign — Day 1** to start.
 
-[![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000) [![rank](https://make.fun/badge/best-open-world-game-20261224-0000/bai520hei/tomb-and-throne/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000) [![reward](https://make.fun/badge/best-open-world-game-20261224-0000/bai520hei/tomb-and-throne/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+To run the make.fun entry point locally (Node 22+, standard library only; copies `game/` and `screenshots/` to the output directory and writes `dossier.json` there):
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+Controls: WASD walk, Shift run, E build/interact/start boss, **Q day/night switch**, 1/2/3 convert burial goods at nightfall, **J/F or click = Sun Spear**, **Space = dodge-roll**, M map, click sets golden route. Difficulty: Normal / Hard (default) / Pharaoh. HUD tracks your pharaoh identity and skill, cycle, day/night, hearts, shield, people, gold, burial goods and spear damage.
